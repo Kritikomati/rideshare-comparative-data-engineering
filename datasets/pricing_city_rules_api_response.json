@@ -1,0 +1,66 @@
+{
+  "api_source": "RideShare Pricing and City Rules API",
+  "generated_date": "2026-05-06",
+  "service_catalog": [
+    {
+      "service_code": "standard",
+      "service_name": "Standard",
+      "base_fare": 4.5,
+      "per_km_rate": 1.75,
+      "per_min_rate": 0.3
+    },
+    {
+      "service_code": "premium",
+      "service_name": "Premium",
+      "base_fare": 8.0,
+      "per_km_rate": 2.6,
+      "per_min_rate": 0.5
+    },
+    {
+      "service_code": "shared",
+      "service_name": "Shared",
+      "base_fare": 3.25,
+      "per_km_rate": 1.2,
+      "per_min_rate": 0.2
+    },
+    {
+      "service_code": "xl",
+      "service_name": "XL",
+      "base_fare": 7.25,
+      "per_km_rate": 2.2,
+      "per_min_rate": 0.42
+    }
+  ],
+  "city_rules": [
+    {
+      "city": "Toronto",
+      "currency": "CAD",
+      "tax_rate": 0.13,
+      "airport_fee": 6.0
+    },
+    {
+      "city": "Mississauga",
+      "currency": "CAD",
+      "tax_rate": 0.13,
+      "airport_fee": 6.0
+    },
+    {
+      "city": "Brampton",
+      "currency": "CAD",
+      "tax_rate": 0.13,
+      "airport_fee": 4.5
+    },
+    {
+      "city": "Scarborough",
+      "currency": "CAD",
+      "tax_rate": 0.13,
+      "airport_fee": 4.5
+    },
+    {
+      "city": "North York",
+      "currency": "CAD",
+      "tax_rate": 0.13,
+      "airport_fee": 4.5
+    }
+  ]
+}
